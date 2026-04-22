@@ -1,0 +1,18 @@
+﻿Analyzing details_screen.dart, date_selector.dart...
+
+  error - lib\screens\details_screen.dart:38:26 - The getter 'isLoadingDetails' isn't defined for the type 'MovieProvider'. Try importing the library that defines 'isLoadingDetails', correcting the name to the name of an existing getter, or defining a getter or field named 'isLoadingDetails'. - undefined_getter
+  error - lib\screens\details_screen.dart:41:26 - The getter 'movieDetails' isn't defined for the type 'MovieProvider'. Try importing the library that defines 'movieDetails', correcting the name to the name of an existing getter, or defining a getter or field named 'movieDetails'. - undefined_getter
+  error - lib\screens\details_screen.dart:45:36 - The getter 'movieDetails' isn't defined for the type 'MovieProvider'. Try importing the library that defines 'movieDetails', correcting the name to the name of an existing getter, or defining a getter or field named 'movieDetails'. - undefined_getter
+  error - lib\widgets\date_selector.dart:24:27 - The argument type 'DateTime' can't be assigned to the parameter type 'String'.  - argument_type_not_assignable
+  error - lib\widgets\date_selector.dart:45:58 - The getter 'day' isn't defined for the type 'String'. Try importing the library that defines 'day', correcting the name to the name of an existing getter, or defining a getter or field named 'day'. - undefined_getter
+  error - lib\widgets\date_selector.dart:46:60 - The getter 'month' isn't defined for the type 'String'. Try importing the library that defines 'month', correcting the name to the name of an existing getter, or defining a getter or field named 'month'. - undefined_getter
+  error - lib\widgets\date_selector.dart:49:54 - The argument type 'DateTime' can't be assigned to the parameter type 'String'.  - argument_type_not_assignable
+warning - lib\widgets\date_selector.dart:44:60 - The operand can't be 'null', so the condition is always 'true'. Remove the condition. - unnecessary_null_comparison
+warning - lib\widgets\date_selector.dart:45:56 - The '!' will have no effect because the receiver can't be null. Try removing the '!' operator. - unnecessary_non_null_assertion
+warning - lib\widgets\date_selector.dart:46:58 - The '!' will have no effect because the receiver can't be null. Try removing the '!' operator. - unnecessary_non_null_assertion
+warning - lib\widgets\date_selector.dart:123:43 - The operand can't be 'null', so the condition is always 'true'. Remove the condition. - unnecessary_null_comparison
+warning - lib\widgets\date_selector.dart:123:76 - The operand can't be 'null', so the condition is always 'true'. Remove the condition. - unnecessary_null_comparison
+   info - lib\screens\details_screen.dart:247:29 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\widgets\date_selector.dart:99:58 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+
+14 issues found.
